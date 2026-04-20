@@ -16,12 +16,12 @@ public class Pravilo {
     @Column(name = "idPravilo", nullable = false)
     private Integer id;
 
-    @Size(max = 45)
+    @Size(max = 255)
     @NotNull
-    @Column(name = "naziv", nullable = false, length = 45)
+    @Column(name = "naziv", nullable = false)
     private String naziv;
 
-    @Size(max = 45)
+    @Size(max = 255)
     @Column(name = "opis")
     private String opis;
 

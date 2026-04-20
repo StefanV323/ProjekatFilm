@@ -65,7 +65,7 @@
     </c:if>
 
     <div class="rules-box center-text">
-        <h3>Rules</h3>
+        <h2>Rules</h2>
 
         <c:forEach var="pravilo" items="${pravila}">
             <div class="rule-item">

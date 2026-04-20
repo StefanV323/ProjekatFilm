@@ -6,11 +6,11 @@ import jakarta.validation.constraints.Size;
 public class PraviloDTO {
 
     @NotBlank(message = "Name cannot be empty")
-    @Size(min = 3, max = 45, message = "Name must be between 3 and 45 characters")
+    @Size(min = 3, max = 255, message = "Name must be between 3 and 255 characters")
     private String naziv;
 
 
-    @Size(max = 1000, message = "Description is too long")
+    @Size(max = 255, message = "Description is too long")
     private String opis;
 
     public String getNaziv() {
