@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE jasperReport PUBLIC "-//JasperReports//DTD Report Design//EN"
+        "http://jasperreports.sourceforge.net/dtds/jasperreport.dtd">
+
+<jasperReport name="account_report" pageWidth="595" pageHeight="842" columnWidth="515"
+              leftMargin="40" rightMargin="40" topMargin="50" bottomMargin="50">
+
+    <field name="nazivAccount" class="java.lang.String"/>
+    <field name="emailAccount" class="java.lang.String"/>
+    <field name="ulogaAccount" class="java.lang.String"/>
+    <field name="postKorisnika" class="java.lang.Long"/>
+    <field name="komentariKorisnika" class="java.lang.Long"/>
+    <field name="restrikcijaTip" class="java.lang.String"/>
+    <field name="restrikcijaRazlog" class="java.lang.String"/>
+    <field name="restrikcijaTrajanje" class="java.lang.String"/>
+
+    <title>
+        <band height="40">
+            <staticText>
+                <reportElement x="0" y="0" width="300" height="30"/>
+                <text><![CDATA[Account Report]]></text>
+            </staticText>
+        </band>
+    </title>
+
+    <detail>
+        <band height="250">
+
+            <staticText>
+                <reportElement x="0" y="0" width="120" height="20"/>
+                <text><![CDATA[Username:]]></text>
+            </staticText>
+            <textField>
+                <reportElement x="130" y="0" width="250" height="20"/>
+                <textFieldExpression><![CDATA[$F{nazivAccount}]]></textFieldExpression>
+            </textField>
+
+            <staticText>
+                <reportElement x="0" y="30" width="120" height="20"/>
+                <text><![CDATA[Email:]]></text>
+            </staticText>
+            <textField>
+                <reportElement x="130" y="30" width="250" height="20"/>
+                <textFieldExpression><![CDATA[$F{emailAccount}]]></textFieldExpression>
+            </textField>
+
+            <staticText>
+                <reportElement x="0" y="60" width="120" height="20"/>
+                <text><![CDATA[Role:]]></text>
+            </staticText>
+            <textField>
+                <reportElement x="130" y="60" width="250" height="20"/>
+                <textFieldExpression><![CDATA[$F{ulogaAccount}]]></textFieldExpression>
+            </textField>
+
+            <staticText>
+                <reportElement x="0" y="90" width="120" height="20"/>
+                <text><![CDATA[Posts:]]></text>
+            </staticText>
+            <textField>
+                <reportElement x="130" y="90" width="250" height="20"/>
+                <textFieldExpression><![CDATA[$F{postKorisnika}]]></textFieldExpression>
+            </textField>
+
+            <staticText>
+                <reportElement x="0" y="120" width="120" height="20"/>
+                <text><![CDATA[Comments:]]></text>
+            </staticText>
+            <textField>
+                <reportElement x="130" y="120" width="250" height="20"/>
+                <textFieldExpression><![CDATA[$F{komentariKorisnika}]]></textFieldExpression>
+            </textField>
+
+            <staticText>
+                <reportElement x="0" y="150" width="120" height="20"/>
+                <text><![CDATA[Restriction Type:]]></text>
+            </staticText>
+            <textField>
+                <reportElement x="130" y="150" width="250" height="20"/>
+                <textFieldExpression><![CDATA[$F{restrikcijaTip}]]></textFieldExpression>
+            </textField>
+
+            <staticText>
+                <reportElement x="0" y="180" width="120" height="20"/>
+                <text><![CDATA[Restriction Reason:]]></text>
+            </staticText>
+            <textField>
+                <reportElement x="130" y="180" width="350" height="20"/>
+                <textFieldExpression><![CDATA[$F{restrikcijaRazlog}]]></textFieldExpression>
+            </textField>
+
+            <staticText>
+                <reportElement x="0" y="210" width="120" height="20"/>
+                <text><![CDATA[Restriction Duration:]]></text>
+            </staticText>
+            <textField>
+                <reportElement x="130" y="210" width="250" height="20"/>
+                <textFieldExpression><![CDATA[$F{restrikcijaTrajanje}]]></textFieldExpression>
+            </textField>
+
+        </band>
+    </detail>
+
+</jasperReport>
